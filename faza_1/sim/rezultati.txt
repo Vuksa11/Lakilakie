@@ -1,0 +1,43 @@
+OK     dati_sqrt_tb_pajplajn                17.6 s  KRAJ testa korena
+OK     dati_div_tb_pajplajn                  1.9 s  Provereno 1000 deljenja, gresaka: 0
+OK     dati_sqrt_tb_sekv                    13.8 s  KRAJ testa korena
+OK     dati_div_tb_sekv                      0.6 s  Provereno 1000 deljenja, gresaka: 0
+OK     dati_nbody_tb_n64_original            7.0 s  KRAJ: N = 64, upisa: 64, gresaka: 0, taktova (registar cycles): 4171
+OK     dati_nbody_tb_n1                      0.8 s  KRAJ: N = 1, upisa: 1, gresaka: 0, taktova (registar cycles): 76
+OK     dati_nbody_tb_n2                      0.8 s  KRAJ: N = 2, upisa: 2, gresaka: 0, taktova (registar cycles): 79
+OK     dati_nbody_tb_n37                     3.0 s  KRAJ: N = 37, upisa: 37, gresaka: 0, taktova (registar cycles): 1444
+OK     dati_nbody_tb_n64                     6.6 s  KRAJ: N = 64, upisa: 64, gresaka: 0, taktova (registar cycles): 4171
+OK     sqrt_16_16_8_pajplajn                30.8 s  REZULTAT: OK sqrt_full_tb 16/16/8 pipelined=true, provera: 66003
+OK     sqrt_30_23_8_pajplajn                 3.4 s  REZULTAT: OK sqrt_full_tb 30/23/8 pipelined=true, provera: 4414
+OK     sqrt_17_9_0_pajplajn                  0.4 s  REZULTAT: OK sqrt_full_tb 17/9/0 pipelined=true, provera: 2192
+OK     sqrt_9_12_7_pajplajn                  0.3 s  REZULTAT: OK sqrt_full_tb 9/12/7 pipelined=true, provera: 904
+OK     sqrt_1_4_3_pajplajn                   0.1 s  REZULTAT: OK sqrt_full_tb 1/4/3 pipelined=true, provera: 73
+OK     div_41_32_32_pajplajn                 5.7 s  REZULTAT: OK div_full_tb 41/32/32 pipelined=true, provera: 4656
+OK     div_16_8_8_pajplajn                   0.5 s  REZULTAT: OK div_full_tb 16/8/8 pipelined=true, provera: 3392
+OK     div_24_13_11_pajplajn                 0.8 s  REZULTAT: OK div_full_tb 24/13/11 pipelined=true, provera: 3425
+OK     div_12_16_20_pajplajn                 0.8 s  REZULTAT: OK div_full_tb 12/16/20 pipelined=true, provera: 2524
+OK     div_7_5_5_pajplajn                    0.4 s  REZULTAT: OK div_full_tb 7/5/5 pipelined=true, provera: 4655
+OK     sqrt_16_16_8_sekv                    31.8 s  REZULTAT: OK sqrt_full_tb 16/16/8 pipelined=false, provera: 65822
+OK     sqrt_30_23_8_sekv                     4.4 s  REZULTAT: OK sqrt_full_tb 30/23/8 pipelined=false, provera: 4149
+OK     sqrt_17_9_0_sekv                      0.5 s  REZULTAT: OK sqrt_full_tb 17/9/0 pipelined=false, provera: 2095
+OK     sqrt_9_12_7_sekv                      0.3 s  REZULTAT: OK sqrt_full_tb 9/12/7 pipelined=false, provera: 771
+OK     sqrt_1_4_3_sekv                       0.0 s  REZULTAT: OK sqrt_full_tb 1/4/3 pipelined=false, provera: 36
+OK     div_41_32_32_sekv                     8.1 s  REZULTAT: OK div_full_tb 41/32/32 pipelined=false, provera: 4316
+OK     div_16_8_8_sekv                       0.6 s  REZULTAT: OK div_full_tb 16/8/8 pipelined=false, provera: 3316
+OK     div_24_13_11_sekv                     1.0 s  REZULTAT: OK div_full_tb 24/13/11 pipelined=false, provera: 3316
+OK     div_12_16_20_sekv                     1.1 s  REZULTAT: OK div_full_tb 12/16/20 pipelined=false, provera: 2316
+OK     div_7_5_5_sekv                        0.5 s  REZULTAT: OK div_full_tb 7/5/5 pipelined=false, provera: 4612
+OK     delay_line_tb                         0.1 s  REZULTAT: OK delay_line_tb, provera: 2000
+OK     distance_pipeline_tb                  0.7 s  REZULTAT: OK distance_pipeline_tb, provera: 2491
+OK     reciprocal_pipeline_tb                2.7 s  REZULTAT: OK reciprocal_pipeline_tb, provera: 2491
+OK     contribution_pipeline_tb              1.4 s  REZULTAT: OK contribution_pipeline_tb, provera: 2491
+OK     nbody_accumulator_tb                  0.3 s  REZULTAT: OK nbody_accumulator_tb, provera: 6295
+OK     nbody_formatter_tb                    0.1 s  REZULTAT: OK nbody_formatter_tb, provera: 1408
+OK     nbody_lane_tb                         1.1 s  REZULTAT: OK nbody_lane_tb, provera: 34
+OK     nbody_read_delay_tb                   0.1 s  REZULTAT: OK nbody_read_delay_tb, provera: 980
+OK     nbody_accel_full_tb                   7.7 s  REZULTAT: OK nbody_accel_full_tb, provera: 330
+OK     nbody_controller_tb                   0.3 s  REZULTAT: OK nbody_controller_tb P=1, provera: 41648
+OK     nbody_distributor_tb                  0.1 s  REZULTAT: OK nbody_distributor_tb P=1, provera: 1998
+OK     nbody_input_manager_tb                0.1 s  REZULTAT: OK nbody_input_manager_tb P=1, provera: 2992
+OK     nbody_output_manager_tb               0.0 s  REZULTAT: OK nbody_output_manager_tb P=1, provera: 180
+UKUPNO: 42 od 42 testova proslo, 50 s

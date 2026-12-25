@@ -1,0 +1,48 @@
+OK     dati_nbody_tb_n64_original           10.4 s  KRAJ: N = 64, upisa: 64, gresaka: 0, taktova (registar cycles): 4171
+OK     dati_nbody_tb_n1                      1.0 s  KRAJ: N = 1, upisa: 1, gresaka: 0, taktova (registar cycles): 76
+OK     dati_nbody_tb_n2                      1.0 s  KRAJ: N = 2, upisa: 2, gresaka: 0, taktova (registar cycles): 79
+OK     dati_nbody_tb_n37                     4.1 s  KRAJ: N = 37, upisa: 37, gresaka: 0, taktova (registar cycles): 1444
+OK     dati_nbody_tb_n64                    10.3 s  KRAJ: N = 64, upisa: 64, gresaka: 0, taktova (registar cycles): 4171
+OK     dati_omotac_n37                       8.4 s  REZULTAT: OK nbody_wrapper_tb N=37 taktova=1444, provera: 1024
+OK     dati_omotac_n64                      21.3 s  REZULTAT: OK nbody_wrapper_tb N=64 taktova=4171, provera: 1024
+OK     nbody_controller_tb_p3                0.2 s  REZULTAT: OK nbody_controller_tb P=3, provera: 19814
+OK     nbody_controller_tb_p8                0.1 s  REZULTAT: OK nbody_controller_tb P=8, provera: 13940
+OK     nbody_controller_tb_p16               0.1 s  REZULTAT: OK nbody_controller_tb P=16, provera: 5311
+OK     nbody_distributor_tb_p4               0.1 s  REZULTAT: OK nbody_distributor_tb P=4, provera: 7992
+OK     nbody_distributor_tb_p16              0.7 s  REZULTAT: OK nbody_distributor_tb P=16, provera: 31968
+OK     nbody_input_manager_tb_p3             0.1 s  REZULTAT: OK nbody_input_manager_tb P=3, provera: 3276
+OK     nbody_input_manager_tb_p16            0.1 s  REZULTAT: OK nbody_input_manager_tb P=16, provera: 4352
+OK     nbody_output_manager_tb_p4            0.1 s  REZULTAT: OK nbody_output_manager_tb P=4, provera: 720
+OK     nbody_output_manager_tb_p16           0.1 s  REZULTAT: OK nbody_output_manager_tb P=16, provera: 2880
+OK     akcelerator_p1_razvodjenje           24.2 s  REZULTAT: OK nbody_accel_full_tb P=1 systolic=false, provera: 330
+OK     akcelerator_p2_razvodjenje           31.4 s  REZULTAT: OK nbody_accel_full_tb P=2 systolic=false, provera: 330
+OK     akcelerator_p2_sistolicki            31.0 s  REZULTAT: OK nbody_accel_full_tb P=2 systolic=true, provera: 330
+OK     akcelerator_p3_razvodjenje           36.3 s  REZULTAT: OK nbody_accel_full_tb P=3 systolic=false, provera: 330
+OK     akcelerator_p3_sistolicki            36.9 s  REZULTAT: OK nbody_accel_full_tb P=3 systolic=true, provera: 330
+OK     akcelerator_p4_razvodjenje           39.9 s  REZULTAT: OK nbody_accel_full_tb P=4 systolic=false, provera: 330
+OK     akcelerator_p4_sistolicki            39.7 s  REZULTAT: OK nbody_accel_full_tb P=4 systolic=true, provera: 330
+OK     akcelerator_p8_razvodjenje           53.4 s  REZULTAT: OK nbody_accel_full_tb P=8 systolic=false, provera: 330
+OK     akcelerator_p8_sistolicki            52.2 s  REZULTAT: OK nbody_accel_full_tb P=8 systolic=true, provera: 330
+OK     akcelerator_p16_razvodjenje          89.1 s  REZULTAT: OK nbody_accel_full_tb P=16 systolic=false, provera: 330
+OK     akcelerator_p16_sistolicki           86.0 s  REZULTAT: OK nbody_accel_full_tb P=16 systolic=true, provera: 330
+OK     kick_drift_pipeline_tb                0.2 s  REZULTAT: OK kick_drift_pipeline_tb, provera: 2520
+OK     nbody_memory_manager_tb               0.1 s  REZULTAT: OK nbody_memory_manager_tb, provera: 28882
+OK     nbody_block_buffer_tb_b1              0.2 s  REZULTAT: OK nbody_block_buffer_tb velicina=1, provera: 958
+OK     nbody_block_buffer_tb_b5              0.2 s  REZULTAT: OK nbody_block_buffer_tb velicina=5, provera: 1458
+OK     nbody_block_buffer_tb_b16             0.2 s  REZULTAT: OK nbody_block_buffer_tb velicina=16, provera: 2281
+OK     nbody_integrator_tb_b1                0.6 s  REZULTAT: OK nbody_integrator_tb blok=1, provera: 3870
+OK     nbody_integrator_tb_b4                0.3 s  REZULTAT: OK nbody_integrator_tb blok=4, provera: 3870
+OK     nbody_integrator_tb_b16               0.3 s  REZULTAT: OK nbody_integrator_tb blok=16, provera: 3870
+OK     nbody_integrator_tb_b64               0.3 s  REZULTAT: OK nbody_integrator_tb blok=64, provera: 3870
+OK     nbody_sim_controller_tb_spojen_false    0.2 s  REZULTAT: OK nbody_sim_controller_tb spojeni_prolaz=false, provera: 22257
+OK     nbody_sim_controller_tb_spojen_true    0.2 s  REZULTAT: OK nbody_sim_controller_tb spojeni_prolaz=true, provera: 18576
+OK     sistem_int_n1_k1_p1                   5.3 s  KRAJ: N = 1, K = 1, P = 1, provera: 21504, gresaka: 0, taktova rezim 0: 76, rezim 1: 195
+OK     sistem_int_n2_k3_p4                   6.3 s  KRAJ: N = 2, K = 3, P = 4, provera: 2688, gresaka: 0, taktova rezim 0: 79, rezim 1: 450
+OK     sistem_int_n37_k1_p1                 15.0 s  KRAJ: N = 37, K = 1, P = 1, provera: 2688, gresaka: 0, taktova rezim 0: 1444, rezim 1: 3153
+OK     sistem_int_n37_k8_p4                 83.2 s  KRAJ: N = 37, K = 8, P = 4, provera: 2688, gresaka: 0, taktova rezim 0: 448, rezim 1: 6138
+OK     sistem_int_n37_k8_p8_sist_spojen    104.4 s  KRAJ: N = 37, K = 8, P = 8, provera: 2688, gresaka: 0, taktova rezim 0: 271, rezim 1: 3849
+OK     sistem_int_n64_k1_p3_sist            72.5 s  KRAJ: N = 64, K = 1, P = 3, provera: 2688, gresaka: 0, taktova rezim 0: 1485, rezim 1: 3439
+OK     sistem_int_n64_k8_p4_sist           131.5 s  KRAJ: N = 64, K = 8, P = 4, provera: 2688, gresaka: 0, taktova rezim 0: 1105, rezim 1: 13395
+OK     sistem_int_izlazak_p2                21.8 s  KRAJ: N = 20, K = 6, P = 2, provera: 2688, gresaka: 0, taktova rezim 0: 277, rezim 1: 2871
+OK     sistem_int_izlazak_p4_sist_spojen    25.6 s  KRAJ: N = 20, K = 6, P = 4, provera: 2688, gresaka: 0, taktova rezim 0: 181, rezim 1: 1989
+UKUPNO: 47 od 47 testova proslo, 302 s

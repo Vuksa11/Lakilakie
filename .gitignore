@@ -1,0 +1,10 @@
+# izlaz testova
+sim/build/
+__pycache__/
+
+# Vivado projekti koje prave skripte iz faza_2
+nbody_vivado/
+nbody_vivado_integracija/
+.Xil/
+*.jou
+vivado*.log
